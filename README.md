@@ -75,3 +75,7 @@ Les exemples sont fictifs. Les simulations illustrent des hypothèses à rendeme
 - [AMF — Comprendre les frais](https://www.amf-france.org/fr/espace-epargnants/les-frais-des-placements-financiers/comprendre-les-frais-des-placements-financiers)
 - [Service Public — Plan d’épargne en actions](https://www.service-public.gouv.fr/particuliers/vosdroits/F2385)
 - [Service Public — Fiscalité des revenus de placement](https://www.service-public.gouv.fr/particuliers/vosdroits/F2613)
+
+---
+
+© 2026 Riadh MNASRI · Créateur de Stock Market Starter.

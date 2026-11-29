@@ -93,3 +93,32 @@ h1 em{display:inline-block;margin-top:.12em;font-weight:400}
     padding-inline: .75rem;
   }
 }
+
+.masthead {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: .1rem .85rem;
+}
+
+.masthead small,
+.copyright {
+  color: var(--muted);
+  font-size: .85rem;
+}
+
+.copyright {
+  display: block;
+  margin-top: .3rem;
+}
+
+@media (max-width: 420px) {
+  .masthead {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .masthead small {
+    padding-left: 2.35rem;
+  }
+}
