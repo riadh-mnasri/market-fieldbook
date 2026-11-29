@@ -18,3 +18,78 @@ h1 em{display:inline-block;margin-top:.12em;font-weight:400}
 .course nav,.course article,.lab form,.lab>div{border-radius:0}.course article{border-top:3px solid var(--blue)}.course nav a[aria-current]{box-shadow:inset 3px 0 var(--blue)}
 .case,output{border-left:3px solid #b63d26}.button,button{border-radius:0}.section-head h2,.panel>h2{color:var(--blue)}
 @media(max-width:740px){.hero{grid-template-columns:minmax(0,1fr);padding-top:2.6rem;padding-bottom:2.35rem}.wrap{width:calc(100% - 2.25rem)}h1{font-size:clamp(2.52rem,10vw,4.1rem)}.plate{margin-right:7px}.section-head{align-items:start}.intro>p:not(.kicker){font-size:1rem}.bar nav a{min-width:44px;justify-content:center}}
+
+/* Reading column */
+.course article {
+  padding: clamp(1.2rem, 4vw, 2.75rem);
+}
+
+.course article > h3 {
+  font-size: clamp(1.95rem, 4vw, 2.65rem);
+  letter-spacing: -.035em;
+  max-width: 24ch;
+}
+
+.lesson-copy,
+.course .case,
+.course .quiz,
+.practice-link {
+  max-width: 63ch;
+}
+
+.lesson-copy {
+  margin-top: 1.5rem;
+  font-size: clamp(1.04rem, 1.55vw, 1.13rem);
+  line-height: 1.72;
+}
+
+.lesson-copy section + section {
+  margin-top: 1.1rem;
+}
+
+.lesson-copy h4 {
+  margin: 0 0 .2rem;
+  font-size: 1em;
+  line-height: 1.35;
+}
+
+.lesson-copy p {
+  margin: 0;
+}
+
+.course .case {
+  margin-block: 1.5rem .9rem;
+  padding: .85rem 1.15rem;
+  line-height: 1.65;
+}
+
+.practice-link a,
+.source a {
+  color: var(--blue);
+  text-underline-offset: .18em;
+}
+
+.course .quiz {
+  margin-top: 1.4rem;
+  padding-top: .35rem;
+}
+
+.quiz label {
+  border: 1px solid var(--line);
+  padding: .5rem .7rem;
+}
+
+.quiz label:has(input:checked) {
+  border-color: var(--blue);
+  background: #eef0ff;
+}
+
+@media (max-width: 420px) {
+  .course article {
+    padding-inline: 1rem;
+  }
+
+  .course .case {
+    padding-inline: .75rem;
+  }
+}

@@ -53,8 +53,10 @@ function renderLesson() {
   const completed = state.done.includes(current)
   get('lesson').innerHTML = `
     <p class="kicker">LEÇON ${index + 1} · ${lesson.time} MIN</p><h3>${lesson.title}</h3>
-    ${lesson.sections.map(([title, text]) => `<p><strong>${title}</strong><br>${text}</p>`).join('')}
+    <div class="lesson-copy">${lesson.sections.map(([title, text]) => `<section><h4>${title}</h4><p>${text}</p></section>`).join('')}</div>
     <div class="case"><strong>En pratique</strong><p>${lesson.example}</p></div>
+    ${lesson.id === 'risque' ? '<p class="practice-link"><a href="#growth">Tester un scénario dans le simulateur de capital</a></p>' : ''}
+    ${lesson.id === 'ordres' ? '<p class="practice-link"><a href="#order">Essayer cet ordre dans le carnet fictif</a></p>' : ''}
     <p class="source"><a href="${lesson.source[1]}">${lesson.source[0]}</a></p>
     <form id="quiz"><fieldset class="quiz"><legend>${lesson.question}</legend>
     ${lesson.choices.map((choice, position) => `<label><input required type="radio" name="answer" value="${position}"> ${choice}</label>`).join('')}
