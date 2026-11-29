@@ -2,6 +2,9 @@
 
 **Comprendre la Bourse. Avant d’y investir.**
 
+[Ouvrir Market Fieldbook](https://market-fieldbook.vercel.app)
+
+
 Market Fieldbook est un carnet interactif en français pour acquérir les bases de l’investissement en bourse. Le parcours associe des explications courtes, des exemples chiffrés et des mises en situation. Il s’adresse aux personnes qui souhaitent comprendre ce qu’elles achètent, ce qu’elles paient et ce qu’elles risquent avant de placer leur argent.
 
 ## Le parcours
