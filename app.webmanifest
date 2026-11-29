@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Stock Market Starter",
+  "short_name": "Stock Starter",
+  "lang": "fr",
+  "description": "Apprendre les bases de l’investissement en bourse avec des leçons et des simulateurs.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f9f6ef",
+  "theme_color": "#243a93",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
