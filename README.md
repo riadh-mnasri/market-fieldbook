@@ -78,4 +78,4 @@ Les exemples sont fictifs. Les simulations illustrent des hypothèses à rendeme
 
 ---
 
-© 2026 Riadh MNASRI · Créateur de Stock Market Starter.
+Copyright © 2026 Riadh MNASRI · Créateur de Stock Market Starter.

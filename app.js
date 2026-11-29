@@ -156,7 +156,7 @@ get('download').addEventListener('click', () => {
   const labels = ['Objectif et date', 'Budget et réserve', 'Allocation et règles']
   const notes = ['goal', 'budget', 'rules'].map((key, index) => labels[index] + '\n' + plan.elements[key].value)
   const checks = checklist.map((item, index) => (state.checked.includes(index) ? '[x] ' : '[ ] ') + item)
-  const text = ['Mon plan d’investissement', ...notes, 'Avant mon premier ordre\n' + checks.join('\n'), '© 2026 Riadh MNASRI · Stock Market Starter'].join('\n\n')
+  const text = ['Mon plan d’investissement', ...notes, 'Avant mon premier ordre\n' + checks.join('\n'), 'Copyright © 2026 Riadh MNASRI · Stock Market Starter'].join('\n\n')
   const url = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' }))
   const link = document.createElement('a')
   link.href = url
