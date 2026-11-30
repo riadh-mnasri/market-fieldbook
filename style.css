@@ -122,3 +122,25 @@ h1 em{display:inline-block;margin-top:.12em;font-weight:400}
     padding-left: 2.35rem;
   }
 }
+
+.practice-intro { max-width: 62ch; }
+#practice { display: grid; gap: 1rem; max-width: 52rem; }
+#practice > button { justify-self: start; }
+.practice-step, #practice-results {
+  border: 1px solid var(--line);
+  padding: clamp(1rem, 3vw, 1.65rem);
+  background: #fffdf8;
+  min-width: 0;
+}
+.practice-step > p { max-width: 65ch; }
+.practice-step .quiz { margin-bottom: 0; min-width: 0; }
+.product-comparison { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+.product-comparison dl { display: block; margin: 0 0 1rem; padding: 0 .85rem; background: #f0f1fa; }
+.product-comparison dl div:first-child { border-top: 0; }
+.practice-feedback { border-left: 3px solid #b63d26; background: #fff0e3; padding: .7rem .9rem; }
+#practice-results { max-width: 52rem; margin-top: 1rem; border-top: 3px solid var(--blue); }
+#practice-results:focus-visible { outline: 3px solid #ab361f; outline-offset: 3px; }
+@media (max-width: 540px) {
+  .product-comparison { grid-template-columns: 1fr; }
+  .bar nav { justify-content: flex-start; }
+}

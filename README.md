@@ -27,6 +27,7 @@ Chaque leçon se termine par une question corrigée et renvoie vers une source o
 
 - **Projection de capital** avec versements mensuels, rendement hypothétique, frais annuels et inflation. Le rendement net annuel est calculé par `(1 + rendement brut) × (1 − frais) − 1`. Les versements sont ajoutés en fin de mois. La projection exclut l’impôt et les frais ponctuels.
 - **Ordres fictifs** sur un carnet à deux niveaux de prix. Comparez l’ordre au marché et l’ordre à cours limité. Examinez le prix moyen, les frais et le reliquat.
+- **Cas pratique guidé** en six décisions, avec deux fiches ETF fictives, calcul des frais, ordre partiel et baisse simulée. Le bilan renvoie vers les leçons à revoir.
 - **Carnet personnel** pour écrire un plan, parcourir une checklist et télécharger un fichier texte.
 - **Lexique** avec recherche insensible aux accents.
 
@@ -50,6 +51,7 @@ Le serveur de développement écoute sur `http://127.0.0.1:4173`. La compilation
 | --- | --- |
 | `index.html` et `style.css` | Interface adaptative et charte éditoriale |
 | `content.js` | Leçons, quiz, sources, lexique et checklist |
+| `practice.js` | Cas fil rouge et bilan corrigé |
 | `app.js` | Navigation, progression, interactions et stockage local |
 | `models.js` et `models.test.js` | Calculs pédagogiques et tests unitaires |
 | `build.mjs` et `vercel.json` | Production du site statique et configuration Vercel |

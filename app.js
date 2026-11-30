@@ -1,15 +1,17 @@
+import { mountPractice } from './practice.js'
 import { lessons, terms, checklist } from './content.js'
 import { projectCapital, simulateOrder } from './models.js'
 
 const get = id => document.getElementById(id)
 const storageKey = 'market-fieldbook-v1'
-const state = { done: [], checked: [], plan: {}, last: lessons[0].id }
+const state = { done: [], checked: [], plan: {}, practice: { answers: [], corrected: false }, last: lessons[0].id }
 
 try {
   const saved = JSON.parse(localStorage.getItem(storageKey))
   if (saved) {
     if (Array.isArray(saved.done)) state.done = lessons.filter(lesson => saved.done.includes(lesson.id)).map(lesson => lesson.id)
     if (Array.isArray(saved.checked)) state.checked = saved.checked
+    if (Array.isArray(saved.practice?.answers)) state.practice = saved.practice
     if (saved.plan && typeof saved.plan === 'object') state.plan = saved.plan
     if (lessons.some(lesson => lesson.id === saved.last)) state.last = saved.last
   }
@@ -134,6 +136,14 @@ order.addEventListener('submit', event => {
   get('order-result').innerHTML = filled
     ? `<p><strong>${filled} part(s) sur ${quantity} au prix moyen de ${euros(subtotal / filled)}.</strong></p><p>Total avec courtage · ${euros(subtotal + fee)}. Solde · ${euros(500 - subtotal - fee)}.</p><p>${remaining} part(s) sans exécution dans cet instantané.</p>`
     : '<p>Aucune offre au prix demandé. Aucune part achetée et aucun frais.</p>'
+})
+
+mountPractice(get('practice'), get('practice-results'), {
+  ...state.practice,
+  save(answers, corrected) {
+    state.practice = { answers, corrected }
+    save()
+  }
 })
 
 const plan = get('plan')
